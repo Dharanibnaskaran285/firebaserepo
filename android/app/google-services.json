@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "8384334334",
+    "project_id": "validation-1603b",
+    "storage_bucket": "validation-1603b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8384334334:android:c9f42f820ab2a3b94f58af",
+        "android_client_info": {
+          "package_name": "com.GT.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd-hG6ixzudqaubU43hJ2ueeRBBL397HQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
