@@ -1,4 +1,5 @@
 import 'package:firebase/Enter.dart';
+import 'package:firebase/botnavi.dart';
 import 'package:firebase/homepg.dart';
 import 'package:firebase/sign.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -19,7 +20,7 @@ class _SppState extends State<Spp> {
     Future.delayed(Duration(seconds: 2),(){
       if(user!=null)
       {
-        Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>pageone()));
+        Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>Bot()));
       }else
       {
         Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>Enter()));
@@ -32,7 +33,7 @@ class _SppState extends State<Spp> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: LinearProgressIndicator(),
+      body:Center(child: CircularProgressIndicator()) ,
     );
   }
 }

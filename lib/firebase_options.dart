@@ -70,6 +70,8 @@ class DefaultFirebaseOptions {
     messagingSenderId: '8384334334',
     projectId: 'validation-1603b',
     storageBucket: 'validation-1603b.firebasestorage.app',
+    androidClientId: '8384334334-vbql27c0rsjlnqeqb9dudkjk37km9ai6.apps.googleusercontent.com',
+    iosClientId: '8384334334-7d7fjrnkuhndl1cbe2o46b9glth0fpip.apps.googleusercontent.com',
     iosBundleId: 'com.GT.firebase',
   );
 
