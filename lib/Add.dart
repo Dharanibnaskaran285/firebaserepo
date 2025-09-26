@@ -45,7 +45,7 @@ class _AddState extends State<Add> {
   @override
   Widget build(BuildContext context) {
 
-    var themePro = Provider.of<ThemePr>(context);
+   var themePro = Provider.of<ThemePr>(context);
 
     return Scaffold(
       appBar: AppBar(

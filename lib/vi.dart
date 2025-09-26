@@ -131,19 +131,109 @@ class _VideoState extends State<Video> {
                 Text("More Like This",style: TextStyle(fontSize: 14),)
               ],
             ),
-            Row(
+
+             Column(
               children: [
-                Padding(
-                  padding: const EdgeInsets.all(8.0),
-                  child: Container(
-                    height: 100,
-                    width: 200,
-                    child: FlickVideoPlayer(
-                        flickManager: flickManager
-                    ),),
-                )
+                Row(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 100,
+                        width: 200,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),),
+                      Text("wednesday's SC1")
+                  ],
+                ),
+                Row(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 100,
+                        width: 200,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),),
+                    Text("wednesday's SC1")
+                  ],
+                ),
+                Row(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 100,
+                        width: 200,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),),
+                    Text("wednesday's SC1")
+                  ],
+                ),
+                Row(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 100,
+                        width: 200,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),),
+                    Text("wednesday's SC1")
+                  ],
+                ),
+                Row(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 100,
+                        width: 200,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),),
+                    Text("wednesday's SC1")
+                  ],
+                ),
+                Row(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 100,
+                        width: 200,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),),
+                    Text("wednesday's SC1")
+                  ],
+                ),
+                Row(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Container(
+                        height: 100,
+                        width: 200,
+                        decoration: BoxDecoration(
+                            color: Colors.blue
+                        ),
+                      ),),
+                    Text("wednesday's SC1")
+                  ],
+                ),
               ],
-            )
+             )
           ]
         ),
       )
